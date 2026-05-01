@@ -1,0 +1,29 @@
+2026-05-01 12:25:40,839 - trading_bot - INFO - Starting CLI order execution in MOCK mode
+2026-05-01 12:25:40,839 - trading_bot.orders - INFO - [MOCK MODE] Preparing to place MARKET BUY order for 0.5 BTCUSDT
+2026-05-01 12:25:40,840 - trading_bot.client - INFO - [MOCK MODE] Initializing MockBinanceClient
+2026-05-01 12:25:40,840 - trading_bot.orders - INFO - [MOCK MODE] Placing order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.5}
+2026-05-01 12:25:40,840 - trading_bot.client - INFO - [MOCK MODE] Simulating futures_create_order with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.5}
+2026-05-01 12:25:41,341 - trading_bot.client - INFO - [MOCK MODE] Mock order response generated: {'orderId': 409876767, 'status': 'FILLED', 'executedQty': '0.5', 'avgPrice': '12881.65', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'timeInForce': 'GTC', 'reduceOnly': False, 'closePosition': False, 'positionSide': 'BOTH'}
+2026-05-01 12:25:41,342 - trading_bot.orders - INFO - [MOCK MODE] Order response received: {'orderId': 409876767, 'status': 'FILLED', 'executedQty': '0.5', 'avgPrice': '12881.65', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'timeInForce': 'GTC', 'reduceOnly': False, 'closePosition': False, 'positionSide': 'BOTH'}
+2026-05-01 12:25:41,361 - trading_bot - ERROR - Validation Error: 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+2026-05-01 12:26:05,608 - trading_bot - INFO - Starting CLI order execution in MOCK mode
+2026-05-01 12:26:05,608 - trading_bot.orders - INFO - [MOCK MODE] Preparing to place MARKET BUY order for 0.5 BTCUSDT
+2026-05-01 12:26:05,608 - trading_bot.client - INFO - [MOCK MODE] Initializing MockBinanceClient
+2026-05-01 12:26:05,608 - trading_bot.orders - INFO - [MOCK MODE] Placing order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.5}
+2026-05-01 12:26:05,608 - trading_bot.client - INFO - [MOCK MODE] Simulating futures_create_order with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.5}
+2026-05-01 12:26:06,109 - trading_bot.client - INFO - [MOCK MODE] Mock order response generated: {'orderId': 984176903, 'status': 'FILLED', 'executedQty': '0.5', 'avgPrice': '11309.02', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'timeInForce': 'GTC', 'reduceOnly': False, 'closePosition': False, 'positionSide': 'BOTH'}
+2026-05-01 12:26:06,110 - trading_bot.orders - INFO - [MOCK MODE] Order response received: {'orderId': 984176903, 'status': 'FILLED', 'executedQty': '0.5', 'avgPrice': '11309.02', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'timeInForce': 'GTC', 'reduceOnly': False, 'closePosition': False, 'positionSide': 'BOTH'}
+2026-05-01 12:26:08,519 - trading_bot - INFO - Starting CLI order execution in MOCK mode
+2026-05-01 12:26:08,519 - trading_bot.orders - INFO - [MOCK MODE] Preparing to place LIMIT SELL order for 1.5 ETHUSDT
+2026-05-01 12:26:08,519 - trading_bot.client - INFO - [MOCK MODE] Initializing MockBinanceClient
+2026-05-01 12:26:08,519 - trading_bot.orders - INFO - [MOCK MODE] Placing order request: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 1.5, 'timeInForce': 'GTC', 'price': 3500.5}
+2026-05-01 12:26:08,519 - trading_bot.client - INFO - [MOCK MODE] Simulating futures_create_order with params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 1.5, 'timeInForce': 'GTC', 'price': 3500.5}
+2026-05-01 12:26:09,020 - trading_bot.client - INFO - [MOCK MODE] Mock order response generated: {'orderId': 510778429, 'status': 'NEW', 'executedQty': '0', 'avgPrice': '3500.5', 'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'timeInForce': 'GTC', 'reduceOnly': False, 'closePosition': False, 'positionSide': 'BOTH'}
+2026-05-01 12:26:09,020 - trading_bot.orders - INFO - [MOCK MODE] Order response received: {'orderId': 510778429, 'status': 'NEW', 'executedQty': '0', 'avgPrice': '3500.5', 'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'timeInForce': 'GTC', 'reduceOnly': False, 'closePosition': False, 'positionSide': 'BOTH'}
+2026-05-01 12:29:59,033 - trading_bot - INFO - Starting CLI order execution in MOCK mode
+2026-05-01 12:29:59,033 - trading_bot.orders - INFO - [MOCK MODE] Preparing to place STOP_MARKET SELL order for 0.5 BTCUSDT
+2026-05-01 12:29:59,033 - trading_bot.client - INFO - [MOCK MODE] Initializing MockBinanceClient
+2026-05-01 12:29:59,034 - trading_bot.orders - INFO - [MOCK MODE] Placing order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.5, 'stopPrice': 50000.0}
+2026-05-01 12:29:59,034 - trading_bot.client - INFO - [MOCK MODE] Simulating futures_create_order with params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.5, 'stopPrice': 50000.0}
+2026-05-01 12:29:59,534 - trading_bot.client - INFO - [MOCK MODE] Mock order response generated: {'orderId': 798213051, 'status': 'NEW', 'executedQty': '0', 'avgPrice': '0', 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'timeInForce': 'GTC', 'reduceOnly': False, 'closePosition': False, 'positionSide': 'BOTH', 'stopPrice': '50000.0'}
+2026-05-01 12:29:59,534 - trading_bot.orders - INFO - [MOCK MODE] Order response received: {'orderId': 798213051, 'status': 'NEW', 'executedQty': '0', 'avgPrice': '0', 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'timeInForce': 'GTC', 'reduceOnly': False, 'closePosition': False, 'positionSide': 'BOTH', 'stopPrice': '50000.0'}
